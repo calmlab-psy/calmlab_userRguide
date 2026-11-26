@@ -66,9 +66,39 @@ format: html
 
 ## Markdown Text
 
-Markdown text is just as if you were writing content in Microsoft Word or Google Docs. You can write up paragraphs of text, create bullet or numbered lists, embed images or web links, create tables, and more. The text is formatted using a language known as **Markdown**. Markdown is a convenient and flexible way to format text. When a Markdown document is rendered into some output (such as HTML or PDF), the text will be formatted as specified by Markdown syntax. There are a lot of guides on how to use Markdown syntax. I will not cover this so you should check them out on your own. Here is one I reference often: [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet){target="_blank"}
+Markdown text is just as if you were writing content in Microsoft Word or Google Docs. You can write up paragraphs of text, create bullet or numbered lists, embed images or web links, create tables, and more. The text is formatted using a language known as **Markdown**. Markdown is a convenient and flexible way to format text. 
 
-You can also create headers in Markdown. Headers are used to organize the content of a document into sections and subsections. Headers are created by using hash symbols (#) followed by a space and the title of the section. The number of hash symbols used indicates the level of the header. For example, a level 1 header is created with one hash symbol, a level 2 header is created with two hash symbols, and so on.
+```
+This is an example of Markdown formatted text. 
+
+# Use `#` for Headers (Level 1)
+
+## A level 2 header
+
+### A level 3 header
+
+Use asterisks to create **bold** or *italic* text.
+
+Use hyphens to create bullet lists.
+
+-   Bullet list item 1
+
+-   Bullet list item 2
+
+Use numbers to create numbered lists.
+
+1. Numbered list item 1
+
+2. Numbered list item 2
+```
+
+When a Markdown document is rendered into some output (such as HTML or PDF), the text will be formatted as specified by Markdown syntax. 
+
+```{=html}
+<iframe src="/_demos/intro_to_markdown.html" width="100%" height="600px" style="border: none;"></iframe>
+```
+
+There are a lot of guides on how to use Markdown syntax. I will not cover this so you should check them out on your own. Here is one I reference often: [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet){target="_blank"}
 
 Add some markdown text below the YAML header in your open Quarto document. Markdown text can be added anywhere in the document, without surrounding it with any special characters. For example, you can add the following text just below the YAML header:
 

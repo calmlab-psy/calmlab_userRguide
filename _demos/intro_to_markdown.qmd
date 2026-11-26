@@ -1,0 +1,28 @@
+---
+theme: default
+
+format: html
+
+self-contained: true
+---
+This is an example of Markdown formatted text. 
+
+# Use `#` for Headers (Level 1)
+
+## A level 2 header
+
+### A level 3 header
+
+Use asterisks to create **bold** or *italic* text.
+
+Use hyphens to create bullet lists.
+
+-   Bullet list item 1
+
+-   Bullet list item 2
+
+Use numbers to create numbered lists.
+
+1. Numbered list item 1
+
+2. Numbered list item 2
