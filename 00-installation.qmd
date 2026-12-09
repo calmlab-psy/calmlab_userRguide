@@ -21,9 +21,9 @@ Download and install R from the [R Project website](https://www.r-project.org/).
 
 ### Install Positron
 
-Download and install Positron from the [Positron website](https://posit.co/download/rstudio-desktop/).
+Download and install Positron from the [Positron website](https://positron.posit.co/download.html).
 
-1.  Go to the [Positron website](https://posit.co/download/rstudio-desktop/).
+1.  Go to the [Positron website](https://positron.posit.co/download.html).
 2.  Click on the "Download" button.
 3.  Select the appropriate version for your operating system.
 4.  Open and run the installer file that you downloaded. Follow the prompts to complete the installation.
@@ -46,4 +46,4 @@ updateR()
 
 ### Update Positron
 
-To update Positron, go to the [Positron website](https://posit.co/download/rstudio-desktop/) and download the latest version for your operating system. Then, open and run the installer file that you downloaded. Follow the prompts to complete the installation.
+To update Positron, go to the [Positron website](https://positron.posit.co/download.html) and download the latest version for your operating system. Then, open and run the installer file that you downloaded. Follow the prompts to complete the installation.
